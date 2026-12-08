@@ -1,0 +1,439 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		B1000001 /* PosturePalApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000000 /* PosturePalApp.swift */; };
+		B1000003 /* BackgroundAudioManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000002 /* BackgroundAudioManager.swift */; };
+		B1000005 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000004 /* AppDelegate.swift */; };
+		B1000007 /* PostureManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000006 /* PostureManager.swift */; };
+		B1000009 /* CalibrationData.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000008 /* CalibrationData.swift */; };
+		B1000011 /* Settings.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000010 /* Settings.swift */; };
+		B1000013 /* PostureSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000012 /* PostureSession.swift */; };
+		B1000015 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000014 /* HomeView.swift */; };
+		B1000017 /* CalibrationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000016 /* CalibrationView.swift */; };
+		B1000019 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000018 /* SettingsView.swift */; };
+		B1000021 /* PostureRingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000020 /* PostureRingView.swift */; };
+		B1000023 /* StatisticsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000022 /* StatisticsView.swift */; };
+		B1000025 /* GradientBackground.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000024 /* GradientBackground.swift */; };
+		B1000027 /* GlassCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000026 /* GlassCard.swift */; };
+		B1000029 /* AlertSoundGenerator.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000028 /* AlertSoundGenerator.swift */; };
+		B1000031 /* MotionManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000030 /* MotionManager.swift */; };
+		B1000033 /* Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000032 /* Extensions.swift */; };
+		B1000035 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B1000034 /* Assets.xcassets */; };
+		B1000037 /* Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = B1000036 /* Info.plist */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		B1000000 /* PosturePalApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PosturePalApp.swift; sourceTree = "<group>"; };
+		B1000002 /* BackgroundAudioManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BackgroundAudioManager.swift; sourceTree = "<group>"; };
+		B1000004 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		B1000006 /* PostureManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PostureManager.swift; sourceTree = "<group>"; };
+		B1000008 /* CalibrationData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalibrationData.swift; sourceTree = "<group>"; };
+		B1000010 /* Settings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Settings.swift; sourceTree = "<group>"; };
+		B1000012 /* PostureSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PostureSession.swift; sourceTree = "<group>"; };
+		B1000014 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		B1000016 /* CalibrationView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalibrationView.swift; sourceTree = "<group>"; };
+		B1000018 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		B1000020 /* PostureRingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PostureRingView.swift; sourceTree = "<group>"; };
+		B1000022 /* StatisticsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatisticsView.swift; sourceTree = "<group>"; };
+		B1000024 /* GradientBackground.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GradientBackground.swift; sourceTree = "<group>"; };
+		B1000026 /* GlassCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlassCard.swift; sourceTree = "<group>"; };
+		B1000028 /* AlertSoundGenerator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlertSoundGenerator.swift; sourceTree = "<group>"; };
+		B1000030 /* MotionManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MotionManager.swift; sourceTree = "<group>"; };
+		B1000032 /* Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Extensions.swift; sourceTree = "<group>"; };
+		B1000034 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		B1000036 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		B1000038 /* PosturePal.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PosturePal.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		B1000040 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		B1000041 /* PosturePal */ = {
+			isa = PBXGroup;
+			children = (
+				B1000042 /* App */,
+				B1000048 /* Models */,
+				B1000054 /* Views */,
+				B1000062 /* Audio */,
+				B1000064 /* Utilities */,
+				B1000067 /* Resources */,
+				B1000000 /* PosturePalApp.swift */,
+				B1000036 /* Info.plist */,
+			);
+			path = PosturePal;
+			sourceTree = "<group>";
+		};
+		B1000042 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				B1000002 /* BackgroundAudioManager.swift */,
+				B1000004 /* AppDelegate.swift */,
+			);
+			name = App;
+			sourceTree = "<group>";
+		};
+		B1000048 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				B1000006 /* PostureManager.swift */,
+				B1000008 /* CalibrationData.swift */,
+				B1000010 /* Settings.swift */,
+				B1000012 /* PostureSession.swift */,
+			);
+			name = Models;
+			sourceTree = "<group>";
+		};
+		B1000054 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				B1000014 /* HomeView.swift */,
+				B1000016 /* CalibrationView.swift */,
+				B1000018 /* SettingsView.swift */,
+				B1000020 /* PostureRingView.swift */,
+				B1000022 /* StatisticsView.swift */,
+				B1000055 /* Components */,
+			);
+			name = Views;
+			sourceTree = "<group>";
+		};
+		B1000055 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				B1000024 /* GradientBackground.swift */,
+				B1000026 /* GlassCard.swift */,
+			);
+			name = Components;
+			sourceTree = "<group>";
+		};
+		B1000062 /* Audio */ = {
+			isa = PBXGroup;
+			children = (
+				B1000028 /* AlertSoundGenerator.swift */,
+			);
+			name = Audio;
+			sourceTree = "<group>";
+		};
+		B1000064 /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+				B1000030 /* MotionManager.swift */,
+				B1000032 /* Extensions.swift */,
+			);
+			name = Utilities;
+			sourceTree = "<group>";
+		};
+		B1000067 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				B1000034 /* Assets.xcassets */,
+			);
+			name = Resources;
+			sourceTree = "<group>";
+		};
+		B1000068 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				B1000038 /* PosturePal.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		B1000069 /* PosturePal */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B1000072 /* Build configuration list for PBXNativeTarget "PosturePal" */;
+			buildPhases = (
+				B1000070 /* Sources */,
+				B1000040 /* Frameworks */,
+				B1000071 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = PosturePal;
+			productName = PosturePal;
+			productReference = B1000038 /* PosturePal.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		B1000073 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftMigration = 1500;
+				LastUpgradeCheck = 1500;
+				ORGANIZATIONNAME = "PosturePal";
+				TargetAttributes = {
+					B1000069 = {
+						CreatedOnToolsVersion = 15.0;
+						DevelopmentTeam = "";
+					};
+				};
+			};
+			buildConfigurationList = B1000076 /* Build configuration list for PBXProject "PosturePal" */;
+			compatibilityVersion = "Xcode 15.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = B1000074;
+			productRefGroup = B1000068 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				B1000069 /* PosturePal */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		B1000071 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B1000035 /* Assets.xcassets in Resources */,
+				B1000037 /* Info.plist in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		B1000070 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B1000001 /* PosturePalApp.swift in Sources */,
+				B1000003 /* BackgroundAudioManager.swift in Sources */,
+				B1000005 /* AppDelegate.swift in Sources */,
+				B1000007 /* PostureManager.swift in Sources */,
+				B1000009 /* CalibrationData.swift in Sources */,
+				B1000011 /* Settings.swift in Sources */,
+				B1000013 /* PostureSession.swift in Sources */,
+				B1000015 /* HomeView.swift in Sources */,
+				B1000017 /* CalibrationView.swift in Sources */,
+				B1000019 /* SettingsView.swift in Sources */,
+				B1000021 /* PostureRingView.swift in Sources */,
+				B1000023 /* StatisticsView.swift in Sources */,
+				B1000025 /* GradientBackground.swift in Sources */,
+				B1000027 /* GlassCard.swift in Sources */,
+				B1000029 /* AlertSoundGenerator.swift in Sources */,
+				B1000031 /* MotionManager.swift in Sources */,
+				B1000033 /* Extensions.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		B1000077 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		B1000078 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = s;
+				GCC_PREPROCESSOR_DEFINITIONS = "$(inherited)";
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		B1000079 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = PosturePal/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.posturepal.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		B1000080 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = PosturePal/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.posturepal.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		B1000072 /* Build configuration list for PBXNativeTarget "PosturePal" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B1000079 /* Debug */,
+				B1000080 /* Release */,
+			);
+			defaultConfigurationIsRelease = 0;
+			defaultConfigurationName = Release;
+		};
+		B1000076 /* Build configuration list for PBXProject "PosturePal" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B1000077 /* Debug */,
+				B1000078 /* Release */,
+			);
+			defaultConfigurationIsRelease = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+	};
+	rootObject = B1000073 /* Project object */;
+}

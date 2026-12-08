@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WorkspaceSettings
+   version = "1.0"
+   xcodeVersion = "15.0">
+   <FileReferenceList
+      useStaticAnalyzer = "NO"
+      useDynamicAnalyzer = "NO"
+      enableAddressSanitizer = "NO"
+      enableThreadSanitizer = "NO"
+      enableUndefinedBehaviorSanitizer = "NO"/>
+</WorkspaceSettings>
